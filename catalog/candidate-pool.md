@@ -1,6 +1,6 @@
 # 候选池
 
-- 更新：2026-07-28T11:30:42
+- 更新：2026-07-28T11:33:51
 - **B2 审核结论：建议的 13 条全部通过，已中文化入库**
 - 暂缓：`qms-nonconformance-disposition`、`mfg-energy-benchmark`
 
