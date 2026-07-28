@@ -39,3 +39,15 @@ qms-fishbone-is-is-not,鱼骨图与是与不是问题界定(Is/Is Not),质量QMS
 eng-lessons-learned,项目经验教训库,研发设计,研发设计,项目/研发,B3,automotive lessons-learned（改编）
 mfg-bullwhip-demand,订单波动放大(牛鞭/长鞭效应),PMC计划物料,供应链,PMC/供应链,B3,asgard algo-sc-bullwhip（改编）
 odoo-inventory-purchase,Odoo库存与采购流程,制造业办公,计划PMC,IT/采购/仓储,B3,aas odoo inventory+purchase（合并改编）
+mfg-predictive-maintenance,预测性维护PdM,制造执行,产线MES,设备/工程,B4,asgard mfg-predictive-maintenance（改编）
+lean-toc-bottleneck,约束理论TOC与瓶颈管理,精益,工艺,精益/计划,B4,asgard biz-toc（改编）
+eng-change-impact,工程变更影响分析,研发设计,研发设计,研发/项目,B4,automotive change-impact（改编）
+eng-mbse-architecture,MBSE系统架构要点,研发设计,研发设计,系统工程/研发,B4,automotive mbse（改编；原R2暂缓）
+biz-supply-chain-strategy,供应链战略框架,PMC计划物料,供应链,供应链/经营,B4,asgard biz-supply-chain（改编；原R2暂缓）
+biz-value-chain,波特价值链分析(制造),精益,工艺,经营/精益,B4,asgard biz-value-chain（改编）
+qms-capability-cpk,过程能力Cp/Cpk,质量QMS,质量QMS,质量/工艺,B4,asgard algo-mfg-cpk（改编）
+mfg-eoq-lot-sizing,经济订货批量与生产批量,PMC计划物料,计划PMC,采购/PMC,B4,asgard algo-sc-eoq（改编）
+qms-5why,5Why根因分析,质量QMS,质量QMS,质量,B4,automotive 5-why（改编）
+qms-layered-process-audit,分层过程审核LPA,质量QMS,质量QMS,质量/生产,B4,原创中文（公开LPA实践）
+odoo-accounting-mfg,Odoo制造会计与存货成本,制造业办公,财务成本,财务/IT,B4,aas odoo-accounting（改编）
+odoo-edi-supply,Odoo EDI供应协同,制造业办公,供应链,IT/供应链,B4,aas odoo-edi（改编）

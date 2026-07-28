@@ -63,6 +63,12 @@
 | 供应商管理库存 | VMI | |
 | 三单匹配 | Three-way Match | PO–收货–发票 |
 | 经验教训 | Lessons Learned | |
+| 预测性维护 | PdM | P-F 曲线 / 状态监测 |
+| 约束理论 | TOC | Theory of Constraints |
+| 过程能力 / 过程性能 | Cp·Cpk / Pp·Ppk | 稳态后再报能力 |
+| 分层过程审核 | LPA | Layered Process Audit |
+| 价值链 | Value Chain | Porter；区别于精益 VSM |
+| 电子数据交换 | EDI | EDIFACT / X12 等 |
 
 ## 易歧义补注
 

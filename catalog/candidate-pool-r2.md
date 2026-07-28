@@ -28,7 +28,7 @@
 | P2 | `mfg-bullwhip-demand` | 订单波动放大（牛鞭/长鞭效应）诊断与缓解 | 计划物流 | 通过-已中文化B3 |
 | P2 | `odoo-inventory-purchase` | Odoo库存与采购流程 | 制造业办公 | 通过-已中文化B3 |
 
-## 建议暂缓
+## 原建议暂缓 → B4 已补完
 
-- `biz-supply-chain-strategy` — 供应链战略框架（计划物流）— **暂缓**
-- `eng-mbse-architecture` — MBSE系统架构要点（研发设计）— **暂缓**
+- `biz-supply-chain-strategy` — 供应链战略框架 → **通过-已中文化B4**
+- `eng-mbse-architecture` — MBSE系统架构要点 → **通过-已中文化B4**

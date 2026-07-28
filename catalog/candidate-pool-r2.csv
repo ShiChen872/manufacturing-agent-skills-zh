@@ -8,9 +8,9 @@ R2,质量体系,qms-doe,试验设计DOE入门应用,上游改编候选,asgard-ai
 R2,计划物流,mfg-warehouse-ops,仓储运营与库位盘点,上游改编候选,sickn33/agentic-awesome-skills,skills/warehouse/SKILL.md,44033,PMC下游；收发存拣配,是,P1,通过-已中文化B3
 R2,计划物流,mfg-supply-chain-risk,供应链风险审计,上游改编候选,sickn33/agentic-awesome-skills,skills/supply-chain-risk-auditor/SKILL.md,44033,单点依赖/交付风险,是,P1,通过-已中文化B3
 R2,计划物流,mfg-bullwhip-demand,订单波动放大(牛鞭/长鞭效应),上游改编候选,asgard-ai-platform/skills,algo-sc-bullwhip/SKILL.md,222,预测与批量放大诊断,是,P2,通过-已中文化B3
-R2,计划物流,biz-supply-chain-strategy,供应链战略框架,上游改编候选,asgard-ai-platform/skills,biz-supply-chain/SKILL.md,222,偏战略；可与风险审计搭配,否,P2,暂缓
+R2,计划物流,biz-supply-chain-strategy,供应链战略框架,上游改编候选,asgard-ai-platform/skills,biz-supply-chain/SKILL.md,222,偏战略；可与风险审计搭配,否,P2,通过-已中文化B4
 R2,制造执行,odoo-manufacturing-advisor,Odoo制造模块顾问,上游改编候选,sickn33/agentic-awesome-skills,skills/odoo-manufacturing-advisor/SKILL.md,44033,ERP落地高频；中文重写触发语,是,P1,通过-已中文化B3
 R2,精益,lean-six-sigma-dmaic,精益六西格玛DMAIC,上游改编候选,asgard-ai-platform/skills,biz-lean-six-sigma/SKILL.md,222,改善项目方法论总览,是,P1,通过-已中文化B3
 R2,研发设计,eng-lessons-learned,项目经验教训库,上游改编候选,jherrodthomas/automotive-skills-suite,skills/lessons-learned-builder.skill,2448,项目复盘结构化,是,P2,通过-已中文化B3
-R2,研发设计,eng-mbse-architecture,MBSE系统架构要点,上游改编候选,jherrodthomas/automotive-skills-suite,skills/mbse-model-architecture-builder.skill,2448,系统工程偏深；可选,否,P2,暂缓
+R2,研发设计,eng-mbse-architecture,MBSE系统架构要点,上游改编候选,jherrodthomas/automotive-skills-suite,skills/mbse-model-architecture-builder.skill,2448,系统工程偏深；可选,否,P2,通过-已中文化B4
 R2,制造业办公,odoo-inventory-purchase,Odoo库存与采购流程,上游合并候选,sickn33/agentic-awesome-skills,skills/odoo-inventory-optimizer/SKILL.md,44033,合并 inventory+purchase 为一中文skill,是,P2,通过-已中文化B3

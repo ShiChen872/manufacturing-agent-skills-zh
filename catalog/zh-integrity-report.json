@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-07-28T11:55:18",
+  "generated_at": "2026-07-28T12:01:17",
   "overall": "通过",
   "counts": {
-    "有效": 40
+    "有效": 52
   },
   "skills": [
     {
@@ -479,6 +479,150 @@
       "bytes": 1525,
       "cjk_chars": 331,
       "cjk_ratio": 0.731,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-predictive-maintenance",
+      "status": "有效",
+      "bytes": 1911,
+      "cjk_chars": 411,
+      "cjk_ratio": 0.675,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "lean-toc-bottleneck",
+      "status": "有效",
+      "bytes": 2063,
+      "cjk_chars": 467,
+      "cjk_ratio": 0.784,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "eng-change-impact",
+      "status": "有效",
+      "bytes": 1728,
+      "cjk_chars": 392,
+      "cjk_ratio": 0.764,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "eng-mbse-architecture",
+      "status": "有效",
+      "bytes": 1742,
+      "cjk_chars": 385,
+      "cjk_ratio": 0.696,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "biz-supply-chain-strategy",
+      "status": "有效",
+      "bytes": 1914,
+      "cjk_chars": 428,
+      "cjk_ratio": 0.734,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "biz-value-chain",
+      "status": "有效",
+      "bytes": 1721,
+      "cjk_chars": 397,
+      "cjk_ratio": 0.786,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-capability-cpk",
+      "status": "有效",
+      "bytes": 1761,
+      "cjk_chars": 372,
+      "cjk_ratio": 0.691,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-eoq-lot-sizing",
+      "status": "有效",
+      "bytes": 1935,
+      "cjk_chars": 401,
+      "cjk_ratio": 0.672,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-5why",
+      "status": "有效",
+      "bytes": 1640,
+      "cjk_chars": 358,
+      "cjk_ratio": 0.77,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-layered-process-audit",
+      "status": "有效",
+      "bytes": 1542,
+      "cjk_chars": 351,
+      "cjk_ratio": 0.75,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "odoo-accounting-mfg",
+      "status": "有效",
+      "bytes": 1822,
+      "cjk_chars": 404,
+      "cjk_ratio": 0.691,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "odoo-edi-supply",
+      "status": "有效",
+      "bytes": 1612,
+      "cjk_chars": 338,
+      "cjk_ratio": 0.684,
       "name_match": true,
       "has_zh_description": true,
       "has_trigger": true,

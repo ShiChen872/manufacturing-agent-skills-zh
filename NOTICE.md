@@ -1,7 +1,7 @@
 # NOTICE — 来源与改编声明
 
 本仓库 `manufacturing-agent-skills-zh` 中的 Skills 为**原创中文重写**，面向国内制造业岗位话术与交付模板。  
-方法论骨架参考公开的制造业管理知识（OEE、MPS/MRP、APQP、PPAP、FMEA、SPC、8D、VSM、SMED、DBR、JSA、MOC、TPM、看板、标准成本、ECR/ECN、MSA、DOE、MRB、DMAIC、牛鞭效应等），**不是**对上游仓库的逐字翻译或整文件复制。
+方法论骨架参考公开的制造业管理知识（OEE、MPS/MRP、APQP、PPAP、FMEA、SPC、8D、VSM、SMED、DBR、JSA、MOC、TPM、看板、标准成本、ECR/ECN、MSA、DOE、MRB、DMAIC、TOC、PdM、Cpk、LPA、牛鞭效应等），**不是**对上游仓库的逐字翻译或整文件复制。
 
 ## 灵感来源（致谢）
 

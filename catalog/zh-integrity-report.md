@@ -1,8 +1,8 @@
 # 中文 Skills 完整性校验报告
 
-- 生成时间：2026-07-28T11:55:18
+- 生成时间：2026-07-28T12:01:17
 - 总评：**通过**
-- 技能：有效 40 / 存疑 0 / 失效 0
+- 技能：有效 52 / 存疑 0 / 失效 0
 
 ## Skills 逐条
 
@@ -48,3 +48,15 @@
 | `eng-lessons-learned` | 有效 | 1493 | 329 | 0.738 | OK |
 | `mfg-bullwhip-demand` | 有效 | 2227 | 514 | 0.779 | OK |
 | `odoo-inventory-purchase` | 有效 | 1525 | 331 | 0.731 | OK |
+| `mfg-predictive-maintenance` | 有效 | 1911 | 411 | 0.675 | OK |
+| `lean-toc-bottleneck` | 有效 | 2063 | 467 | 0.784 | OK |
+| `eng-change-impact` | 有效 | 1728 | 392 | 0.764 | OK |
+| `eng-mbse-architecture` | 有效 | 1742 | 385 | 0.696 | OK |
+| `biz-supply-chain-strategy` | 有效 | 1914 | 428 | 0.734 | OK |
+| `biz-value-chain` | 有效 | 1721 | 397 | 0.786 | OK |
+| `qms-capability-cpk` | 有效 | 1761 | 372 | 0.691 | OK |
+| `mfg-eoq-lot-sizing` | 有效 | 1935 | 401 | 0.672 | OK |
+| `qms-5why` | 有效 | 1640 | 358 | 0.77 | OK |
+| `qms-layered-process-audit` | 有效 | 1542 | 351 | 0.75 | OK |
+| `odoo-accounting-mfg` | 有效 | 1822 | 404 | 0.691 | OK |
+| `odoo-edi-supply` | 有效 | 1612 | 338 | 0.684 | OK |

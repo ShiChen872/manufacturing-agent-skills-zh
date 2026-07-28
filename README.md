@@ -5,7 +5,7 @@
 - 仓库：https://github.com/ShiChen872/manufacturing-agent-skills-zh
 - 协议：MIT
 - 语言：中文为主，关键术语附英文对照；**易歧义术语**见 [references/term-glossary.md](references/term-glossary.md) 文末补注
-- 当前：**B1 14 + B2 13 + B3 13 = 40 条**
+- 当前：**B1 14 + B2 13 + B3 13 + B4 12 = 52 条**
 
 ## Skills 一览
 
@@ -64,6 +64,23 @@
 | `mfg-bullwhip-demand` | 订单波动放大（牛鞭/长鞭效应） | PMC / 供应链 |
 | `odoo-inventory-purchase` | Odoo 库存与采购流程 | IT / 采购 / 仓储 |
 
+### B4 预测维护 / TOC / 能力指数 / 战略与 Odoo 补强（12）
+
+| Skill | 能力 | 典型岗位 |
+|-------|------|----------|
+| `mfg-predictive-maintenance` | 预测性维护（P-F / 状态监测） | 设备 / 工程 |
+| `lean-toc-bottleneck` | 约束理论 TOC 与瓶颈管理 | 精益 / 计划 |
+| `eng-change-impact` | 工程变更影响分析 | 研发 / 项目 |
+| `eng-mbse-architecture` | MBSE 系统架构要点 | 系统工程 / 研发 |
+| `biz-supply-chain-strategy` | 供应链战略框架 | 供应链 / 经营 |
+| `biz-value-chain` | 波特价值链（制造） | 经营 / 精益 |
+| `qms-capability-cpk` | 过程能力 Cp/Cpk | 质量 / 工艺 |
+| `mfg-eoq-lot-sizing` | EOQ 与生产批量 | 采购 / PMC |
+| `qms-5why` | 5Why 根因专篇 | 质量 |
+| `qms-layered-process-audit` | 分层过程审核 LPA | 质量 / 生产 |
+| `odoo-accounting-mfg` | Odoo 制造会计与存货成本 | 财务 / IT |
+| `odoo-edi-supply` | Odoo EDI 供应协同 | IT / 供应链 |
+
 ## 安装
 
 ### Cursor
@@ -92,7 +109,8 @@ cp -R manufacturing-agent-skills-zh/skills/* ~/.claude/skills/
 
 - 已发布索引：[catalog/skills-index.csv](catalog/skills-index.csv)
 - R1 候选池：[catalog/candidate-pool.md](catalog/candidate-pool.md)
-- R2 候选池（B3 已通过 13 条）：[catalog/candidate-pool-r2.md](catalog/candidate-pool-r2.md)
+- R2 候选池（B3 已通过）：[catalog/candidate-pool-r2.md](catalog/candidate-pool-r2.md)
+- R3/B4 补完说明：[catalog/candidate-pool-r3.md](catalog/candidate-pool-r3.md)
 
 ## 改造原则
 
