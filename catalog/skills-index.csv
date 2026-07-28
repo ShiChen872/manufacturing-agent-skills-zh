@@ -1,0 +1,15 @@
+skill_id,中文名称,技能类别,制造环节,适用岗位,灵感来源摘要
+mfg-oee-analysis,OEE分析,制造执行,产线MES,产线主管/设备工程师,asgard mfg-oee-analysis（改编）
+mfg-production-planning,生产计划MPS/MRP,PMC计划物料,计划PMC,PMC/计划员,asgard mfg-production-planning（改编）
+mfg-production-scheduling,生产排程,制造执行,产线MES,排程员/车间主管,AAS production-scheduling + babysitter DBR（改编）
+mfg-inventory-safety-stock,安全库存与补货,PMC计划物料,计划PMC,物料计划/仓储,asgard safety-stock/EOQ（改编）
+mfg-supplier-scorecard,供应商记分卡,PMC计划物料,供应链,采购/SQE,asgard mfg-supplier-scorecard（改编）
+qms-apqp,APQP先期质量策划,质量QMS,质量QMS,质量/项目质量,automotive/QE APQP（改编）
+qms-ppap,PPAP生产件批准,质量QMS,质量QMS,质量/SQE,automotive PPAP（改编）
+qms-pfmea,过程FMEA,质量QMS,质量QMS,工艺质量,automotive PFMEA（改编）
+qms-dfmea,设计FMEA,质量QMS,研发设计,研发质量,automotive DFMEA（改编）
+qms-control-plan,控制计划,质量QMS,质量QMS,质量/工艺,automotive control-plan（改编）
+qms-spc,SPC统计过程控制,质量QMS,质量QMS,质量/工艺,automotive+asgard SPC（改编）
+qms-8d,8D问题解决,质量QMS,质量QMS,质量/客诉,automotive 8D（改编）
+lean-vsm,价值流图VSM,研发设计/精益,工艺,精益/工艺,babysitter value-stream-mapper（改编）
+lean-smed-changeover,SMED快速换型,制造执行/精益,产线MES,精益/产线,babysitter changeover-optimizer（改编）
