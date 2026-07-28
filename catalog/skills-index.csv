@@ -26,3 +26,16 @@ mfg-demand-forecast,需求预测与准确度,PMC计划物料,计划PMC,PMC/销�
 qms-iatf-internal-audit,IATF16949内部审核,质量QMS,质量QMS,体系质量,B2,QE iatf-16949-audit（改编）
 qms-ncr-car,不合格NCR与纠正措施CAR,质量QMS,质量QMS,质量/IQC,B2,QE ncr-writing（改编）
 lean-5s-audit,5S审核与改善,精益,工艺,精益/车间,B2,babysitter five-s-auditor（改编）
+mfg-capacity-planning,产能规划与负荷平衡,制造执行,计划PMC,PMC/计划,B3,babysitter capacity-planner（改编）
+qms-msa-gage-rr,测量系统分析MSA/量具R&R,质量QMS,质量QMS,质量/计量,B3,automotive msa-gage-rr（改编）
+qms-nonconformance-disposition,不合格品评审与处置,质量QMS,质量QMS,质量/MRB,B3,aas quality-nonconformance（改编）
+lean-six-sigma-dmaic,精益六西格玛DMAIC,精益,工艺,精益/质量,B3,asgard biz-lean-six-sigma（改编）
+mfg-energy-benchmark,工厂能耗对标与改善,能源,能源,能源/设备,B3,babysitter energy-auditor（改编）
+mfg-supply-chain-risk,供应链风险审计,PMC计划物料,供应链,采购/供应链,B3,aas supply-chain-risk-auditor（改编）
+mfg-warehouse-ops,仓储运营与库位盘点,PMC计划物料,计划PMC,仓储/物流,B3,aas warehouse（改编）
+odoo-manufacturing-advisor,Odoo制造模块顾问,制造执行,产线MES,IT/PMC,B3,aas odoo-manufacturing-advisor（改编）
+qms-doe,试验设计DOE入门应用,质量QMS,质量QMS,质量/工艺,B3,asgard algo-mfg-doe（改编）
+qms-fishbone-is-is-not,鱼骨图与是/不是问题界定,质量QMS,质量QMS,质量,B3,automotive fishbone（改编）
+eng-lessons-learned,项目经验教训库,研发设计,研发设计,项目/研发,B3,automotive lessons-learned（改编）
+mfg-bullwhip-demand,牛鞭效应诊断与缓解,PMC计划物料,供应链,PMC/供应链,B3,asgard algo-sc-bullwhip（改编）
+odoo-inventory-purchase,Odoo库存与采购流程,制造业办公,计划PMC,IT/采购/仓储,B3,aas odoo inventory+purchase（合并改编）

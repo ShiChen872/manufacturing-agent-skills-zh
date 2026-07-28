@@ -41,3 +41,13 @@
 | 平均绝对百分比误差 | MAPE | |
 | 不合格品报告 / 纠正措施 | NCR / CAR | |
 | 5S | 5S | Seiri–Shitsuke |
+| 材料评审委员会 | MRB | Material Review Board |
+| 量具重复性与再现性 | Gage R&R | |
+| 试验设计 | DOE | Design of Experiments |
+| 定义-测量-分析-改进-控制 | DMAIC | Lean Six Sigma |
+| 粗能力 / 产能负荷 | RCCP / Capacity Load | |
+| 牛鞭效应 | Bullwhip Effect | |
+| 供应商管理库存 | VMI | |
+| 三单匹配 | Three-way Match | PO–收货–发票 |
+| 经验教训 | Lessons Learned | |
+| 是/不是分析 | Is / Is Not | 问题界定 |

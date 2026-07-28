@@ -1,11 +1,11 @@
 # 制造业 Agent Skills（中文核心集）
 
-面向国内离散/流程制造现场的 **Cursor / Claude Code** Agent Skills：排产、PMC、QMS、精益、安环、成本、PLM 变更。
+面向国内离散/流程制造现场的 **Cursor / Claude Code** Agent Skills：排产、PMC、QMS、精益、安环、成本、PLM、仓储供应链、Odoo。
 
 - 仓库：https://github.com/ShiChen872/manufacturing-agent-skills-zh
 - 协议：MIT
 - 语言：中文为主，关键术语附英文对照（见 [references/term-glossary.md](references/term-glossary.md)）
-- 当前：**B1 14 条 + B2 13 条 = 27 条**
+- 当前：**B1 14 + B2 13 + B3 13 = 40 条**
 
 ## Skills 一览
 
@@ -46,6 +46,24 @@
 | `qms-ncr-car` | NCR 与纠正措施 CAR | 质量 / IQC |
 | `lean-5s-audit` | 5S 审核与改善 | 精益 / 车间 |
 
+### B3 产能 / MSA / 处置 / 仓储供应链 / Odoo / 六西格玛（13）
+
+| Skill | 能力 | 典型岗位 |
+|-------|------|----------|
+| `mfg-capacity-planning` | 产能规划与负荷平衡 | PMC / 计划 |
+| `qms-msa-gage-rr` | MSA / 量具 R&R | 质量 / 计量 |
+| `qms-nonconformance-disposition` | 不合格品评审与 MRB 处置 | 质量 / MRB |
+| `lean-six-sigma-dmaic` | 精益六西格玛 DMAIC | 精益 / 质量 |
+| `mfg-energy-benchmark` | 工厂能耗对标与改善 | 能源 / 设备 |
+| `mfg-supply-chain-risk` | 供应链风险审计 | 采购 / 供应链 |
+| `mfg-warehouse-ops` | 仓储运营与库位盘点 | 仓储 / 物流 |
+| `odoo-manufacturing-advisor` | Odoo 制造模块顾问 | IT / PMC |
+| `qms-doe` | 试验设计 DOE 入门 | 质量 / 工艺 |
+| `qms-fishbone-is-is-not` | 鱼骨图与是/不是界定 | 质量 |
+| `eng-lessons-learned` | 项目经验教训库 | 项目 / 研发 |
+| `mfg-bullwhip-demand` | 牛鞭效应诊断与缓解 | PMC / 供应链 |
+| `odoo-inventory-purchase` | Odoo 库存与采购流程 | IT / 采购 / 仓储 |
+
 ## 安装
 
 ### Cursor
@@ -68,12 +86,13 @@ cp -R manufacturing-agent-skills-zh/skills/* ~/.claude/skills/
 | 用途 | 用哪套 |
 |------|--------|
 | Word/Excel/PPT/PDF、代码调试、PRD、调研 | 半导体清单中的通用 Skills |
-| 排产、欠料、OEE、QMS、安环、BOM/变更、成本 | **本仓库** |
+| 排产、欠料、OEE、QMS、安环、BOM/变更、成本、仓储、Odoo | **本仓库** |
 
 ## 索引与候选
 
 - 已发布索引：[catalog/skills-index.csv](catalog/skills-index.csv)
-- 扩大候选池（审核用）：[catalog/candidate-pool.md](catalog/candidate-pool.md)
+- R1 候选池：[catalog/candidate-pool.md](catalog/candidate-pool.md)
+- R2 候选池（B3 已通过 13 条）：[catalog/candidate-pool-r2.md](catalog/candidate-pool-r2.md)
 
 ## 改造原则
 
