@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-07-28T11:22:25",
+  "overall": "通过",
+  "counts": {
+    "有效": 14
+  },
+  "skills": [
+    {
+      "skill_id": "mfg-oee-analysis",
+      "status": "有效",
+      "bytes": 2458,
+      "cjk_chars": 539,
+      "cjk_ratio": 0.44,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-production-planning",
+      "status": "有效",
+      "bytes": 2436,
+      "cjk_chars": 530,
+      "cjk_ratio": 0.438,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-production-scheduling",
+      "status": "有效",
+      "bytes": 2649,
+      "cjk_chars": 608,
+      "cjk_ratio": 0.491,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-inventory-safety-stock",
+      "status": "有效",
+      "bytes": 2473,
+      "cjk_chars": 515,
+      "cjk_ratio": 0.407,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "mfg-supplier-scorecard",
+      "status": "有效",
+      "bytes": 2103,
+      "cjk_chars": 476,
+      "cjk_ratio": 0.47,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-apqp",
+      "status": "有效",
+      "bytes": 2090,
+      "cjk_chars": 467,
+      "cjk_ratio": 0.456,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-ppap",
+      "status": "有效",
+      "bytes": 2369,
+      "cjk_chars": 527,
+      "cjk_ratio": 0.458,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-pfmea",
+      "status": "有效",
+      "bytes": 1886,
+      "cjk_chars": 416,
+      "cjk_ratio": 0.444,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-dfmea",
+      "status": "有效",
+      "bytes": 1797,
+      "cjk_chars": 408,
+      "cjk_ratio": 0.477,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-control-plan",
+      "status": "有效",
+      "bytes": 1885,
+      "cjk_chars": 439,
+      "cjk_ratio": 0.499,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-spc",
+      "status": "有效",
+      "bytes": 2038,
+      "cjk_chars": 428,
+      "cjk_ratio": 0.414,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "qms-8d",
+      "status": "有效",
+      "bytes": 2100,
+      "cjk_chars": 480,
+      "cjk_ratio": 0.475,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "lean-vsm",
+      "status": "有效",
+      "bytes": 1884,
+      "cjk_chars": 425,
+      "cjk_ratio": 0.476,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    },
+    {
+      "skill_id": "lean-smed-changeover",
+      "status": "有效",
+      "bytes": 2025,
+      "cjk_chars": 475,
+      "cjk_ratio": 0.499,
+      "name_match": true,
+      "has_zh_description": true,
+      "has_trigger": true,
+      "sections_ok": true,
+      "issues": []
+    }
+  ]
+}
