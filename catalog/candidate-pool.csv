@@ -1,0 +1,16 @@
+domain,proposed_zh_id,title_zh,source_type,source_repo,source_path,stars,reason,recommend_b2,priority,review_status
+EHS安环,ehs-job-safety-analysis,作业危害分析JSA/JHA,原创中文提案,—,—,0,原53条无安环；国内工厂刚需,是,P0,pending
+EHS安环,ehs-management-of-change,变更安全管理MOC,原创中文提案,—,—,0,工艺/设备变更安全评审缺口,是,P0,pending
+成本制造,cost-standard-costing,标准成本与差异分析,原创中文提案,—,—,0,PMC/财务联动；上游无好用中文skill,是,P0,pending
+成本制造,qms-cost-of-quality,质量成本COQ分析,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/cost-of-quality-analyzer/SKILL.md,1596,补质量经济性；原清单未收录,是,P1,pending
+PLM变更,plm-bom-structure,BOM结构化与齐套检查,原创中文提案,—,—,0,研发-PMC接口；原池偏弱,是,P0,pending
+PLM变更,plm-ecn-ecr,工程变更ECR/ECN流程,上游灵感+原创,jherrodthomas/automotive-skills-suite,skills/change-impact-analysis-builder.skill,2448,变更影响已有英文包；需中文流程版,是,P0,pending
+设备维护,mfg-tpm-autonomous,TPM自主维护与点检,原创中文提案,—,—,0,补OEE下游；点检/红牌,是,P1,pending
+设备维护,mfg-maintenance-planning,维护计划与生产协同,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/maintenance-scheduler/SKILL.md,1596,已在53条英文清单，未中文化,是,P1,pending
+计划物流,mfg-kanban-pull,看板拉动系统设计,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/kanban-system-designer/SKILL.md,1596,精益补强；与VSM配套,是,P1,pending
+计划物流,mfg-demand-forecast,需求预测与准确度,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/demand-forecaster/SKILL.md,1596,PMC补强；已在53未中文化,是,P1,pending
+质量体系,qms-iatf-internal-audit,IATF16949内部审核,上游改编候选,RBraga01/Quality-Engineering-Skills,skills/audit/iatf-16949-audit/SKILL.md,13,体系岗刚需；星低但专题完整,是,P1,pending
+质量体系,qms-ncr-car,不合格品NCR与纠正措施CAR,上游改编候选,RBraga01/Quality-Engineering-Skills,skills/documentation/ncr-writing/SKILL.md,13,与8D互补的日常不合格闭环,是,P1,pending
+质量体系,qms-nonconformance-disposition,不合格品评审与处置,上游改编候选,sickn33/agentic-awesome-skills,skills/quality-nonconformance/SKILL.md,44033,隔离/返工/报废决策,否,P2,pending
+现场精益,lean-5s-audit,5S审核与改善,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/five-s-auditor/SKILL.md,1596,现场基础；易落地,是,P2,pending
+能源,mfg-energy-benchmark,工厂能耗对标与改善,上游灵感+原创,a5c-ai/babysitter,library/specializations/domains/science/chemical-engineering/skills/energy-auditor/SKILL.md,1596,双碳/成本；可中文重写,否,P2,pending
