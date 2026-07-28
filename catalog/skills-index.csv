@@ -1,15 +1,28 @@
-skill_id,中文名称,技能类别,制造环节,适用岗位,灵感来源摘要
-mfg-oee-analysis,OEE分析,制造执行,产线MES,产线主管/设备工程师,asgard mfg-oee-analysis（改编）
-mfg-production-planning,生产计划MPS/MRP,PMC计划物料,计划PMC,PMC/计划员,asgard mfg-production-planning（改编）
-mfg-production-scheduling,生产排程,制造执行,产线MES,排程员/车间主管,AAS production-scheduling + babysitter DBR（改编）
-mfg-inventory-safety-stock,安全库存与补货,PMC计划物料,计划PMC,物料计划/仓储,asgard safety-stock/EOQ（改编）
-mfg-supplier-scorecard,供应商记分卡,PMC计划物料,供应链,采购/SQE,asgard mfg-supplier-scorecard（改编）
-qms-apqp,APQP先期质量策划,质量QMS,质量QMS,质量/项目质量,automotive/QE APQP（改编）
-qms-ppap,PPAP生产件批准,质量QMS,质量QMS,质量/SQE,automotive PPAP（改编）
-qms-pfmea,过程FMEA,质量QMS,质量QMS,工艺质量,automotive PFMEA（改编）
-qms-dfmea,设计FMEA,质量QMS,研发设计,研发质量,automotive DFMEA（改编）
-qms-control-plan,控制计划,质量QMS,质量QMS,质量/工艺,automotive control-plan（改编）
-qms-spc,SPC统计过程控制,质量QMS,质量QMS,质量/工艺,automotive+asgard SPC（改编）
-qms-8d,8D问题解决,质量QMS,质量QMS,质量/客诉,automotive 8D（改编）
-lean-vsm,价值流图VSM,研发设计/精益,工艺,精益/工艺,babysitter value-stream-mapper（改编）
-lean-smed-changeover,SMED快速换型,制造执行/精益,产线MES,精益/产线,babysitter changeover-optimizer（改编）
+skill_id,中文名称,技能类别,制造环节,适用岗位,批次,灵感来源摘要
+mfg-oee-analysis,OEE分析,制造执行,产线MES,产线主管/设备工程师,B1,asgard mfg-oee-analysis（改编）
+mfg-production-planning,生产计划MPS/MRP,PMC计划物料,计划PMC,PMC/计划员,B1,asgard mfg-production-planning（改编）
+mfg-production-scheduling,生产排程,制造执行,产线MES,排程员/车间主管,B1,AAS production-scheduling + babysitter DBR（改编）
+mfg-inventory-safety-stock,安全库存与补货,PMC计划物料,计划PMC,物料计划/仓储,B1,asgard safety-stock/EOQ（改编）
+mfg-supplier-scorecard,供应商记分卡,PMC计划物料,供应链,采购/SQE,B1,asgard mfg-supplier-scorecard（改编）
+qms-apqp,APQP先期质量策划,质量QMS,质量QMS,质量/项目质量,B1,automotive/QE APQP（改编）
+qms-ppap,PPAP生产件批准,质量QMS,质量QMS,质量/SQE,B1,automotive PPAP（改编）
+qms-pfmea,过程FMEA,质量QMS,质量QMS,工艺质量,B1,automotive PFMEA（改编）
+qms-dfmea,设计FMEA,质量QMS,研发设计,研发质量,B1,automotive DFMEA（改编）
+qms-control-plan,控制计划,质量QMS,质量QMS,质量/工艺,B1,automotive control-plan（改编）
+qms-spc,SPC统计过程控制,质量QMS,质量QMS,质量/工艺,B1,automotive+asgard SPC（改编）
+qms-8d,8D问题解决,质量QMS,质量QMS,质量/客诉,B1,automotive 8D（改编）
+lean-vsm,价值流图VSM,研发设计/精益,工艺,精益/工艺,B1,babysitter value-stream-mapper（改编）
+lean-smed-changeover,SMED快速换型,制造执行/精益,产线MES,精益/产线,B1,babysitter changeover-optimizer（改编）
+ehs-job-safety-analysis,作业危害分析JSA,EHS安环,安环,EHS/班组长,B2,原创中文（公开JSA实践）
+ehs-management-of-change,变更安全管理MOC,EHS安环,安环,EHS/工艺,B2,原创中文（公开MOC实践）
+cost-standard-costing,标准成本与差异分析,成本制造,财务成本,财务/PMC,B2,原创中文（标准成本公开知识）
+plm-bom-structure,BOM结构化与齐套,PLM变更,研发设计,工艺/PMC/研发,B2,原创中文
+plm-ecn-ecr,工程变更ECR/ECN,PLM变更,研发设计,研发/项目,B2,automotive变更影响灵感+原创
+qms-cost-of-quality,质量成本COQ,质量QMS,质量QMS,质量/财务,B2,babysitter cost-of-quality（改编）
+mfg-tpm-autonomous,TPM自主维护与点检,制造执行,产线MES,设备/产线,B2,原创中文（TPM公开实践）
+mfg-maintenance-planning,维护计划与生产协同,制造执行,产线MES,设备/计划,B2,babysitter maintenance-scheduler（改编）
+mfg-kanban-pull,看板拉动系统设计,PMC计划物料,产线MES,精益/物料,B2,babysitter kanban-system-designer（改编）
+mfg-demand-forecast,需求预测与准确度,PMC计划物料,计划PMC,PMC/销售计划,B2,babysitter demand-forecaster（改编）
+qms-iatf-internal-audit,IATF16949内部审核,质量QMS,质量QMS,体系质量,B2,QE iatf-16949-audit（改编）
+qms-ncr-car,不合格NCR与纠正措施CAR,质量QMS,质量QMS,质量/IQC,B2,QE ncr-writing（改编）
+lean-5s-audit,5S审核与改善,精益,工艺,精益/车间,B2,babysitter five-s-auditor（改编）

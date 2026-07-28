@@ -31,3 +31,13 @@
 | 量产开始 | SOP | Start of Production |
 | 特殊特性 | Special Characteristics | |
 | 供应商质量工程师 | SQE | Supplier Quality Engineer |
+| 作业危害分析 | JSA / JHA | |
+| 变更管理 | MOC | Management of Change |
+| 标准成本 | Standard Cost | |
+| 工程变更请求/通知 | ECR / ECN | |
+| 质量成本 | COQ | Cost of Quality |
+| 全员生产维护 | TPM | |
+| 看板 | Kanban | |
+| 平均绝对百分比误差 | MAPE | |
+| 不合格品报告 / 纠正措施 | NCR / CAR | |
+| 5S | 5S | Seiri–Shitsuke |

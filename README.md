@@ -1,12 +1,15 @@
 # 制造业 Agent Skills（中文核心集）
 
-面向国内离散/流程制造现场的 **Cursor / Claude Code** Agent Skills：排产、PMC（计划物料）、QMS（质量体系）、精益改善。
+面向国内离散/流程制造现场的 **Cursor / Claude Code** Agent Skills：排产、PMC、QMS、精益、安环、成本、PLM 变更。
 
 - 仓库：https://github.com/ShiChen872/manufacturing-agent-skills-zh
 - 协议：MIT
 - 语言：中文为主，关键术语附英文对照（见 [references/term-glossary.md](references/term-glossary.md)）
+- 当前：**B1 14 条 + B2 13 条 = 27 条**
 
-## 包含的 Skills（首批 14）
+## Skills 一览
+
+### B1 制造执行 / PMC / QMS / 精益（14）
 
 | Skill | 能力 | 典型岗位 |
 |-------|------|----------|
@@ -25,26 +28,36 @@
 | `lean-vsm` | 价值流图 | 精益 / 工艺 |
 | `lean-smed-changeover` | SMED 换型优化 | 精益 / 产线 |
 
+### B2 安环 / 成本 / PLM / 设备 / 体系补强（13）
+
+| Skill | 能力 | 典型岗位 |
+|-------|------|----------|
+| `ehs-job-safety-analysis` | 作业危害分析 JSA | EHS / 班组长 |
+| `ehs-management-of-change` | 变更安全管理 MOC | EHS / 工艺 |
+| `cost-standard-costing` | 标准成本与差异分析 | 财务 / PMC |
+| `plm-bom-structure` | BOM 结构化与齐套 | 工艺 / PMC / 研发 |
+| `plm-ecn-ecr` | 工程变更 ECR/ECN | 研发 / 项目 |
+| `qms-cost-of-quality` | 质量成本 COQ | 质量 / 财务 |
+| `mfg-tpm-autonomous` | TPM 自主维护与点检 | 设备 / 产线 |
+| `mfg-maintenance-planning` | 维护计划与生产协同 | 设备 / 计划 |
+| `mfg-kanban-pull` | 看板拉动系统设计 | 精益 / 物料 |
+| `mfg-demand-forecast` | 需求预测与准确度 | PMC / 销售计划 |
+| `qms-iatf-internal-audit` | IATF 16949 内审 | 体系质量 |
+| `qms-ncr-car` | NCR 与纠正措施 CAR | 质量 / IQC |
+| `lean-5s-audit` | 5S 审核与改善 | 精益 / 车间 |
+
 ## 安装
 
 ### Cursor
 
-将需要的 skill 目录复制到项目或用户 skills 路径，例如：
-
 ```bash
 git clone https://github.com/ShiChen872/manufacturing-agent-skills-zh.git
 cp -R manufacturing-agent-skills-zh/skills/mfg-oee-analysis ~/.cursor/skills/
-# 或复制到当前仓库 .cursor/skills/
+# 或复制全部
+cp -R manufacturing-agent-skills-zh/skills/* ~/.cursor/skills/
 ```
 
 ### Claude Code
-
-```bash
-git clone https://github.com/ShiChen872/manufacturing-agent-skills-zh.git
-cp -R manufacturing-agent-skills-zh/skills/<skill-id> ~/.claude/skills/
-```
-
-也可一次性复制全部：
 
 ```bash
 cp -R manufacturing-agent-skills-zh/skills/* ~/.claude/skills/
@@ -55,14 +68,15 @@ cp -R manufacturing-agent-skills-zh/skills/* ~/.claude/skills/
 | 用途 | 用哪套 |
 |------|--------|
 | Word/Excel/PPT/PDF、代码调试、PRD、调研 | 半导体清单中的通用 Skills |
-| 排产、欠料、OEE、APQP/PPAP/8D、VSM | **本仓库** |
+| 排产、欠料、OEE、QMS、安环、BOM/变更、成本 | **本仓库** |
+
+## 索引与候选
+
+- 已发布索引：[catalog/skills-index.csv](catalog/skills-index.csv)
+- 扩大候选池（审核用）：[catalog/candidate-pool.md](catalog/candidate-pool.md)
 
 ## 改造原则
 
-1. **重写而非机翻**：触发语与模板用国内现场话术（欠料、插单、客诉 8D 等）。
-2. **保留国际方法论骨架**：公式与阶段结构保持可审计。
-3. **合规**：见 [NOTICE.md](NOTICE.md)。
-
-## 索引
-
-见 [catalog/skills-index.csv](catalog/skills-index.csv)。
+1. **重写而非机翻**  
+2. **保留国际方法论骨架**  
+3. **合规**：见 [NOTICE.md](NOTICE.md)
