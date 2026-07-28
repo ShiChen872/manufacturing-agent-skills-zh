@@ -23,9 +23,9 @@
 | P1 | `mfg-warehouse-ops` | 仓储运营与库位盘点 | 计划物流 | 通过-已中文化B3 |
 | P1 | `odoo-manufacturing-advisor` | Odoo制造模块顾问 | 制造执行 | 通过-已中文化B3 |
 | P1 | `qms-doe` | 试验设计DOE入门应用 | 质量体系 | 通过-已中文化B3 |
-| P1 | `qms-fishbone-is-is-not` | 鱼骨图与是/不是问题界定 | 质量体系 | 通过-已中文化B3 |
+| P1 | `qms-fishbone-is-is-not` | 鱼骨图与「是与不是」问题界定（Is/Is Not） | 质量体系 | 通过-已中文化B3 |
 | P2 | `eng-lessons-learned` | 项目经验教训库 | 研发设计 | 通过-已中文化B3 |
-| P2 | `mfg-bullwhip-demand` | 牛鞭效应诊断与缓解 | 计划物流 | 通过-已中文化B3 |
+| P2 | `mfg-bullwhip-demand` | 订单波动放大（牛鞭/长鞭效应）诊断与缓解 | 计划物流 | 通过-已中文化B3 |
 | P2 | `odoo-inventory-purchase` | Odoo库存与采购流程 | 制造业办公 | 通过-已中文化B3 |
 
 ## 建议暂缓

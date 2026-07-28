@@ -29,7 +29,7 @@ description: >-
 ## 换型矩阵与排程
 
 - 建立产品族换型时间矩阵（从 A→B 分钟）  
-- 排程按「近亲序列」减少剧烈切换（如浅色→深色）  
+- 排程按「相近换型序列」（近亲序列）：优先安排换型代价小的切换（如浅色→深色、同族零件）  
 - 长换型可合批，但要算清库存与交期代价  
 
 ## 工作步骤
@@ -65,3 +65,4 @@ description: >-
 | 快速换模 | SMED |
 | 内部换型 / 外部换型 | Internal / External Setup |
 | 换型矩阵 | Changeover Matrix |
+| 相近换型序列（近亲序列） | Product-family / affinity sequencing |
