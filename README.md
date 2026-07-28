@@ -105,9 +105,16 @@ cp -R manufacturing-agent-skills-zh/skills/* ~/.claude/skills/
 | Word/Excel/PPT/PDF、代码调试、PRD、调研 | 半导体清单中的通用 Skills |
 | 排产、欠料、OEE、QMS、安环、BOM/变更、成本、仓储、Odoo | **本仓库** |
 
+**整合清单（去重 + 中文交互评级 + 岗位指南）**  
+本地：`/Users/stonedual/AI-Workspace/03_Cursor/半导体与制造业Agent技能整合清单-20260728.xlsx`  
+说明：[catalog/integration-with-semiconductor.md](catalog/integration-with-semiconductor.md)
+
+注意：半导体原表「功能描述」多为中文，但上游 `SKILL.md` 正文/触发语大多仍是英文；制造现场中文交互请优先本仓库。
+
 ## 索引与候选
 
 - 已发布索引：[catalog/skills-index.csv](catalog/skills-index.csv)
+- 与半导体整合说明：[catalog/integration-with-semiconductor.md](catalog/integration-with-semiconductor.md)
 - R1 候选池：[catalog/candidate-pool.md](catalog/candidate-pool.md)
 - R2 候选池（B3 已通过）：[catalog/candidate-pool-r2.md](catalog/candidate-pool-r2.md)
 - R3/B4 补完说明：[catalog/candidate-pool-r3.md](catalog/candidate-pool-r3.md)
