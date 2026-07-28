@@ -1,0 +1,16 @@
+round,domain,proposed_zh_id,title_zh,source_type,source_repo,source_path,stars,reason,recommend_b3,priority,review_status
+R2,质量体系,qms-nonconformance-disposition,不合格品评审与处置,上游改编候选,sickn33/agentic-awesome-skills,skills/quality-nonconformance/SKILL.md,44033,R1暂缓；与NCR/8D互补的MRB处置,是,P0,pending
+R2,能源,mfg-energy-benchmark,工厂能耗对标与改善,上游灵感+原创,a5c-ai/babysitter,library/specializations/domains/science/chemical-engineering/skills/energy-auditor/SKILL.md,1596,R1暂缓；双碳/成本场景,是,P1,pending
+R2,制造执行,mfg-capacity-planning,产能规划与负荷平衡,上游改编候选,a5c-ai/babysitter,library/specializations/domains/business/operations/skills/capacity-planner/SKILL.md,1596,英文清单未中文化；与MPS配套,是,P0,pending
+R2,质量体系,qms-msa-gage-rr,测量系统分析MSA/量具R&R,上游改编候选,jherrodthomas/automotive-skills-suite,skills/msa-gage-rr-builder.skill,2448,QMS缺口；PPAP/控制计划刚需,是,P0,pending
+R2,质量体系,qms-fishbone-is-is-not,鱼骨图与是/不是问题界定,上游改编候选,jherrodthomas/automotive-skills-suite,skills/fishbone-builder.skill,2448,8D问题描述辅助；现场常用,是,P1,pending
+R2,质量体系,qms-doe,试验设计DOE入门应用,上游改编候选,asgard-ai-platform/skills,algo-mfg-doe/SKILL.md,222,工艺优化/六西格玛补强,是,P1,pending
+R2,计划物流,mfg-warehouse-ops,仓储运营与库位盘点,上游改编候选,sickn33/agentic-awesome-skills,skills/warehouse/SKILL.md,44033,PMC下游；收发存拣配,是,P1,pending
+R2,计划物流,mfg-supply-chain-risk,供应链风险审计,上游改编候选,sickn33/agentic-awesome-skills,skills/supply-chain-risk-auditor/SKILL.md,44033,单点依赖/交付风险,是,P1,pending
+R2,计划物流,mfg-bullwhip-demand,牛鞭效应诊断与缓解,上游改编候选,asgard-ai-platform/skills,algo-sc-bullwhip/SKILL.md,222,预测与批量放大诊断,是,P2,pending
+R2,计划物流,biz-supply-chain-strategy,供应链战略框架,上游改编候选,asgard-ai-platform/skills,biz-supply-chain/SKILL.md,222,偏战略；可与风险审计搭配,否,P2,pending
+R2,制造执行,odoo-manufacturing-advisor,Odoo制造模块顾问,上游改编候选,sickn33/agentic-awesome-skills,skills/odoo-manufacturing-advisor/SKILL.md,44033,ERP落地高频；中文重写触发语,是,P1,pending
+R2,精益,lean-six-sigma-dmaic,精益六西格玛DMAIC,上游改编候选,asgard-ai-platform/skills,biz-lean-six-sigma/SKILL.md,222,改善项目方法论总览,是,P1,pending
+R2,研发设计,eng-lessons-learned,项目经验教训库,上游改编候选,jherrodthomas/automotive-skills-suite,skills/lessons-learned-builder.skill,2448,项目复盘结构化,是,P2,pending
+R2,研发设计,eng-mbse-architecture,MBSE系统架构要点,上游改编候选,jherrodthomas/automotive-skills-suite,skills/mbse-model-architecture-builder.skill,2448,系统工程偏深；可选,否,P2,pending
+R2,制造业办公,odoo-inventory-purchase,Odoo库存与采购流程,上游合并候选,sickn33/agentic-awesome-skills,skills/odoo-inventory-optimizer/SKILL.md,44033,合并 inventory+purchase 为一中文skill,是,P2,pending
